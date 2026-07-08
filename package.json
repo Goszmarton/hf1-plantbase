@@ -1,0 +1,21 @@
+{
+  "name": "plantbase",
+  "version": "1.0.0",
+  "description": "Text-to-SQL agent a növényekről természetes nyelvű kérdésekre",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.110.0",
+    "dotenv": "^17.4.2",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "@types/pg": "^8.20.0",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3"
+  }
+}
